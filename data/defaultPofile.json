@@ -1,0 +1,707 @@
+{
+  "name": "Basic Typing (ETAOIN)",
+  "matrix": [
+    [
+      [
+        {
+          "type": "std",
+          "val": "E",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "T",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "A",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "O",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "I",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "N",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "S",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "H",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "R",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "D",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "L",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "U",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": ".",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "SPACE",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "BACKSPACE",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "ENTER",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "type": "std",
+          "val": "P",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "F",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "M",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "Y",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "G",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "B",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "V",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "K",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "J",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "X",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "Q",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "Z",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "C",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "W",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": ",",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "?",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "type": "std",
+          "val": "7",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "8",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "9",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "/",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "4",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "5",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "6",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "*",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "1",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "2",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "3",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "-",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "0",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": ".",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "=",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "+",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "type": "std",
+          "val": "HOME",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "UP",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "END",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "PGUP",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "std",
+          "val": "LEFT",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "DOWN",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "RIGHT",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "PGDN",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "macro",
+          "val": "C",
+          "mod": {
+            "ctrl": true,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "macro",
+          "val": "V",
+          "mod": {
+            "ctrl": true,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "macro",
+          "val": "C",
+          "mod": {
+            "ctrl": true,
+            "shift": true,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "macro",
+          "val": "V",
+          "mod": {
+            "ctrl": true,
+            "shift": true,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ],
+      [
+        {
+          "type": "macro",
+          "val": "Z",
+          "mod": {
+            "ctrl": true,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "macro",
+          "val": "META",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": true
+          }
+        },
+        {
+          "type": "std",
+          "val": "DEL",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        },
+        {
+          "type": "std",
+          "val": "INSERT",
+          "mod": {
+            "ctrl": false,
+            "shift": false,
+            "alt": false,
+            "meta": false
+          }
+        }
+      ]
+    ]
+  ],
+  "thumbs": [
+    {
+      "type": "locked",
+      "label": "SHIFT / CAPS",
+      "code": 250
+    },
+    {
+      "type": "hold",
+      "label": "L2 (Hold)",
+      "code": 201
+    },
+    {
+      "type": "hold",
+      "label": "L3 (Hold)",
+      "code": 202
+    },
+    {
+      "type": "hold",
+      "label": "L4 (Hold)",
+      "code": 203
+    }
+  ]
+}

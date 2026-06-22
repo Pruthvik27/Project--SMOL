@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberdeck OS v3.0 - Pro Studio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="./studio.css">
+</head>
+
+<body class="min-h-screen flex flex-col items-center p-8 selection:bg-emerald-500/30">
+
+        <div class="w-full max-w-5xl flex justify-between items-end mb-8 border-b border-zinc-800 pb-6">
+        <div>
+            <h1 class="text-4xl font-bold tracking-tight text-zinc-100 flex items-center gap-3">
+                <svg class="w-8 h-8 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                CYBERDECK<span class="text-emerald-500 text-3xl">_</span>OS <span class="text-lg text-zinc-500 font-normal">v3.0</span>
+            </h1>
+            <p class="text-sm text-zinc-400 mt-2">Professional Hardware Configuration Studio</p>
+        </div>
+        
+        <div class="flex items-center gap-3 bg-zinc-900/50 p-1.5 rounded-xl border border-zinc-800">
+            <select id="profileSelect" onchange="changeProfile(this.value)" class="bg-zinc-800 border-none text-sm font-medium rounded-lg px-4 py-2 text-zinc-200 outline-none focus:ring-1 focus:ring-emerald-500 cursor-pointer"></select>
+            <div class="w-px h-6 bg-zinc-700 mx-1"></div>
+            <button id="newProfileBtn" class="text-zinc-400 hover:text-white px-3 py-2 rounded-lg hover:bg-zinc-800 transition text-sm font-medium flex gap-2 items-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path>
+                </svg>
+                New
+            </button>
+
+            <button onclick="deleteCurrentProfile()" class="text-zinc-400 hover:text-red-400 px-3 py-2 rounded-lg hover:bg-zinc-800 transition text-sm font-medium flex gap-2 items-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7L5 7M10 11V17M14 11V17M6 7L7 19C7.1 20 8 21 9 21H15C16 21 16.9 20 17 19L18 7M9 7V5C9 4 10 3 11 3H13C14 3 15 4 15 5V7"></path>
+                </svg>
+                Delete
+            </button>
+            <button onclick="exportProfile()" class="text-zinc-400 hover:text-white px-3 py-2 rounded-lg hover:bg-zinc-800 transition text-sm font-medium flex gap-2 items-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg> Export</button>
+            <label class="text-zinc-400 hover:text-white px-3 py-2 rounded-lg hover:bg-zinc-800 transition text-sm font-medium flex gap-2 items-center cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg> Import
+                <input type="file" id="importFile" class="hidden" accept=".json" onchange="importProfile(event)">
+            </label>
+        </div>
+    </div>
+
+    <div class="w-full max-w-5xl flex gap-6">
+        <div class="w-1/4 flex flex-col gap-4">
+            <div class="glass-panel rounded-2xl p-6 flex flex-col items-center text-center">
+                <div id="statusIndicator" class="w-16 h-16 rounded-2xl bg-zinc-900 border-2 border-zinc-800 mb-5 flex items-center justify-center shadow-inner transition-colors">
+                    <svg class="w-8 h-8 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <button id="connectBtn" class="w-full bg-zinc-800 hover:bg-zinc-700 text-white font-medium py-2.5 px-4 rounded-xl border border-zinc-700 hover:border-zinc-500 transition-all mb-3 text-sm flex items-center justify-center gap-2"> Connect UART</button>
+               <button id="compileBtn" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 px-4 rounded-xl shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all opacity-50 cursor-not-allowed text-sm flex items-center justify-center gap-2" disabled><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Compile & Flash</button>
+               
+                <div class="mt-4 flex flex-col gap-2">
+
+    <button
+        id="toggleHudBtn"
+        class="w-full bg-zinc-800 hover:bg-zinc-700 text-white font-medium py-2 rounded-xl border border-zinc-700 text-sm">
+        Toggle HUD
+    </button>
+
+    <label class="text-xs text-zinc-400">
+        HUD Transparency
+    </label>
+
+    <input
+        id="hudOpacity"
+        type="range"
+        min="20"
+        max="100"
+        value="80"
+        class="w-full">
+
+</div>
+            </div>
+            <div class="glass-panel rounded-2xl p-4 font-mono text-[11px] text-emerald-400/80 flex-1 overflow-y-auto" id="console" style="max-height: 200px;">
+                > TERMINAL ONLINE.<br>
+            </div>
+        </div>
+
+        <div class="flex-1 glass-panel rounded-2xl p-8 flex flex-col relative">
+            <div id="layer-tabs" class="flex justify-center mb-8 bg-zinc-900/60 rounded-xl p-1 w-fit mx-auto border border-zinc-800 shadow-inner">
+                <button onclick="switchLayer(0)" id="tab-0" class="px-5 py-2 rounded-lg text-sm font-semibold transition-all">Base</button>
+                <button onclick="switchLayer(1)" id="tab-1" class="px-5 py-2 rounded-lg text-sm font-semibold transition-all">Thumb 2</button>
+                <button onclick="switchLayer(2)" id="tab-2" class="px-5 py-2 rounded-lg text-sm font-semibold transition-all">Thumb 3</button>
+                <button onclick="switchLayer(3)" id="tab-3" class="px-5 py-2 rounded-lg text-sm font-semibold transition-all">Thumb 4</button>
+            </div>
+
+            <div class="flex justify-center items-center gap-14" id="keyboard-container">
+                <div>
+                    <h3 class="text-center text-zinc-500 mb-4 text-xs font-bold tracking-[0.2em]" id="matrix-title">MAIN MATRIX</h3>
+                    <div class="grid grid-cols-4 gap-4 p-5 rounded-2xl bg-[#111113] border border-zinc-800/80 shadow-inner" id="matrix-grid"></div>
+                </div>
+                <div>
+                    <h3 class="text-center text-zinc-500 mb-4 text-xs font-bold tracking-[0.2em]">THUMB CLUSTER</h3>
+                    <div class="flex flex-col gap-4 p-5 rounded-2xl bg-[#111113] border border-zinc-800/80 shadow-inner" id="thumb-grid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="configModal" class="fixed inset-0 bg-black/80 hidden flex items-center justify-center z-50">
+        <div class="glass-panel rounded-2xl p-8 w-[400px]" id="modalContent">
+            <h2 class="text-2xl font-bold text-white mb-1">Key Binding</h2>
+            <p class="text-xs text-emerald-400 mb-6 font-mono">MAP -> [L<span id="modalLayerNum"></span> : R<span id="modalRowNum"></span> : C<span id="modalColNum"></span>]</p>
+            
+            <div class="flex gap-6 mb-6 border-b border-zinc-800 pb-6">
+                <label class="flex items-center gap-2 text-sm font-medium text-zinc-300 cursor-pointer"><input type="radio" name="keyType" value="std" class="accent-emerald-500 w-4 h-4" checked onchange="toggleModalMode()"> Standard Key</label>
+                <label class="flex items-center gap-2 text-sm font-medium text-zinc-300 cursor-pointer"><input type="radio" name="keyType" value="macro" class="accent-fuchsia-500 w-4 h-4" onchange="toggleModalMode()"> Mod Shortcut</label>
+            </div>
+
+            <div id="modifierSection" class="hidden mb-6 bg-zinc-900/50 p-4 rounded-xl border border-zinc-800">
+                <div class="grid grid-cols-2 gap-4">
+                    <label class="flex items-center gap-3 text-sm cursor-pointer font-medium"><input type="checkbox" id="modCtrl" class="accent-fuchsia-500 w-4 h-4"> CTRL</label>
+                    <label class="flex items-center gap-3 text-sm cursor-pointer font-medium"><input type="checkbox" id="modShift" class="accent-fuchsia-500 w-4 h-4"> SHIFT</label>
+                    <label class="flex items-center gap-3 text-sm cursor-pointer font-medium"><input type="checkbox" id="modAlt" class="accent-fuchsia-500 w-4 h-4"> ALT</label>
+                    <label class="flex items-center gap-3 text-sm cursor-pointer font-medium"><input type="checkbox" id="modMeta" class="accent-fuchsia-500 w-4 h-4"> WIN / CMD</label>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <input type="text" id="keyValue" class="w-full bg-[#09090b] border-2 border-zinc-800 focus:border-emerald-500 rounded-xl px-4 py-3 text-white font-bold text-xl uppercase text-center outline-none transition-colors shadow-inner" placeholder="E.G. SPACE, ENTER, A" autocomplete="off">
+            </div>
+
+            <div class="flex justify-end gap-3">
+                <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-zinc-400 hover:text-white transition-colors">Cancel</button>
+                <button onclick="saveKeyConfig()" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-2.5 rounded-xl text-sm font-bold shadow-lg transition-colors">Apply Config</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="thumbModal" class="fixed inset-0 bg-black/80 hidden flex items-center justify-center z-50">
+        <div class="glass-panel rounded-2xl p-8 w-[380px]">
+            <h2 class="text-xl font-bold text-white mb-2">Thumb Switch Behavior</h2>
+            <p class="text-sm text-zinc-400 mb-6">How should this layer switch actuate?</p>
+            
+            <div class="flex flex-col gap-4 mb-8">
+                <label class="flex items-start gap-4 p-4 border border-zinc-700 rounded-xl cursor-pointer hover:bg-zinc-800 transition">
+                    <input type="radio" name="thumbType" value="hold" class="accent-blue-500 w-5 h-5 mt-0.5" checked>
+                    <div>
+                        <span class="block text-white font-bold mb-1">Hold (Momentary)</span>
+                        <span class="text-xs text-zinc-500">Layer is active only while the button is held down.</span>
+                    </div>
+                </label>
+                <label class="flex items-start gap-4 p-4 border border-zinc-700 rounded-xl cursor-pointer hover:bg-zinc-800 transition">
+                    <input type="radio" name="thumbType" value="toggle" class="accent-fuchsia-500 w-5 h-5 mt-0.5">
+                    <div>
+                        <span class="block text-white font-bold mb-1">Toggle (Lock)</span>
+                        <span class="text-xs text-zinc-500">Tap once to turn Layer ON. Tap again to turn OFF.</span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="flex justify-end">
+                <button onclick="saveThumbBehavior()" class="bg-blue-600 hover:bg-blue-500 w-full text-white px-6 py-3 rounded-xl text-sm font-bold shadow-lg transition-colors">Confirm Selection</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./studio.js"></script>
+
+</body>
+</html>

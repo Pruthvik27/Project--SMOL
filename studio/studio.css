@@ -1,0 +1,31 @@
+body { background-color: #09090b; color: #e4e4e7; font-family: ui-sans-serif, system-ui, sans-serif; }
+        
+        .keycap {
+            background-color: #18181b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 0 #000, 0 5px 10px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1);
+            transition: all 0.05s ease-in-out;
+        }
+        .keycap:active {
+            transform: translateY(4px);
+            box-shadow: 0 0 0 #000, 0 1px 2px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+        }
+        .keycap:hover { background-color: #27272a; border-color: rgba(255,255,255,0.1); }
+        
+        .keycap-macro { border-color: rgba(217, 70, 239, 0.4); box-shadow: 0 4px 0 #4a044e, inset 0 1px 0 rgba(255,255,255,0.1); }
+        .keycap-macro:active { transform: translateY(4px); box-shadow: 0 0 0 #000; }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        #configModal, #thumbModal { backdrop-filter: blur(8px); }
+        .layer-fade { animation: fadeIn 0.2s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: scale(0.99); } to { opacity: 1; transform: scale(1); } }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 4px; 
+        }
